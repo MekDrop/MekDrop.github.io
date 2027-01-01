@@ -48,7 +48,7 @@
     "eslint-plugin-cypress": "^7.2.0",
     "eslint-plugin-vue": "^10.14.0",
     "glob": "^14.0.6",
-    "postcss": "^8.5.34",
+    "postcss": "^8.5.35",
     "prettier": "^3.10.1",
     "quasar-app-extension-ssg": "^5.2",
     "vite-plugin-sitemap": "^0.11.0",
