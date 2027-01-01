@@ -44,7 +44,7 @@
     "autoprefixer": "^10.7.1",
     "cypress": "^15.21.1",
     "eslint": "^10.17.0",
-    "eslint-config-prettier": "^10.1.9",
+    "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-cypress": "^7.2.0",
     "eslint-plugin-vue": "^10.14.0",
     "glob": "^15.0.19",
