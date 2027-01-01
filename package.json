@@ -45,7 +45,7 @@
     "cypress": "^15.21.1",
     "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
-    "eslint-plugin-cypress": "^7.2.0",
+    "eslint-plugin-cypress": "^7.3.0",
     "eslint-plugin-vue": "^10.14.0",
     "glob": "^15.0.19",
     "postcss": "^8.5.35",
